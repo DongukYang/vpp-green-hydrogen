@@ -1,0 +1,34 @@
+# The repository holds code only. Inputs, settings and outputs stay on your machine.
+
+# outputs of the scripts
+results/
+
+# downloaded inputs (data/README.md); only the notes are tracked
+data/**
+!data/**/
+!data/README.md
+
+# local settings, data files of any kind and anything marked private, wherever they are
+sites.toml
+*.csv
+*.json
+*.npz
+*.xls
+*.xlsx
+*.zip
+*private*
+*PRIVATE*
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
