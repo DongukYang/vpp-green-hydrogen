@@ -3,7 +3,7 @@
 Code for the paper
 
 > D. Yang, W.-H. Park, "Distribution System Operator Dispatch of Competing Virtual Power Plants for Green Hydrogen
-> from Surplus Wind Power", *Applied Energy* (accepted December 2026).
+> from Surplus Wind Power", *Applied Energy* (Dec. 2026).
 
 The paper studies how a distribution system operator can turn wind surplus above firm export limits into hydrogen.
 Its framework has three coupled layers. In the market layer, three virtual power plants compete for the surplus in
