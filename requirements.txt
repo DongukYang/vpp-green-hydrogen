@@ -1,0 +1,11 @@
+# Python 3.11 or newer.  requirements.lock.txt lists the exact versions of the checked environment.
+numpy>=2.0,<3
+pandas>=2.2,<3
+scipy>=1.13,<2
+scikit-learn>=1.5,<2
+xgboost>=3.0,<4
+PuLP>=3.0,<4          # includes the CBC solver
+pandapower>=3.2,<4
+networkx>=3.0
+xlrd>=2.0             # weather file (.xls)
+openpyxl>=3.1         # weather file saved as .xlsx

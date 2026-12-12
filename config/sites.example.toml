@@ -1,0 +1,21 @@
+# Site settings of the open-data files.
+#
+# The paper labels the four wind plants after their IEEE 30-bus connection buses (WF-21, WF-9, WF-14a,
+# WF-14b) and does not name them. To run the scripts on the open data, copy this file to
+# config/sites.toml (not tracked by git) and fill it in; data/README.md describes the files.
+# The quick run on synthetic inputs (python run_all.py --quick) does not need this file.
+
+[plants]            # site label = plant name as written in the column "발전구분" of the generation file
+"WF-21"  = "plant name"
+"WF-9"   = "plant name"
+"WF-14a" = "plant name"
+"WF-14b" = "plant name"
+
+[nameplate_mw]      # nameplate rating of each plant [MW]; its metered series is normalized by this value
+"WF-21"  = 0.0
+"WF-9"   = 0.0
+"WF-14a" = 0.0
+"WF-14b" = 0.0
+
+[weather]
+station = "station name"   # value of the column "사업소" for the weather station of the WF-21 site

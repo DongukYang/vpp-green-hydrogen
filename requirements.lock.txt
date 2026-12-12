@@ -1,0 +1,12 @@
+# Versions of the environment in which the code was run and checked
+# (Python 3.13.18, Ubuntu 24.04, x86-64):   pip install -r requirements.lock.txt
+numpy==2.4.6
+pandas==2.3.3
+scipy==1.18.1
+scikit-learn==1.9.1
+xgboost==3.2.0
+PuLP==3.3.2
+pandapower==3.5.6
+networkx==3.7
+xlrd==2.0.2
+openpyxl==3.1.5

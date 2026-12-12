@@ -1,0 +1,7 @@
+[tool.black]
+line-length = 120
+extend-exclude = "verify/"    # the table of checks is kept one check per line
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]    # PuLP 3 announces its version-4 interface
