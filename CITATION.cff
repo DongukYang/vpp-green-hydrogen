@@ -18,6 +18,7 @@ preferred-citation:
     - family-names: Park
       given-names: Woan-Ho
   journal: "Applied Energy"
-  year: 2026
-  status: in-press
-  # add volume, article number and DOI (and correct the year if needed) once the article is published
+  volume: 431
+  start: 129597
+  year: 2027
+  doi: "10.1016/j.apenergy.2026.129597"
