@@ -145,13 +145,15 @@ If you use this code, please cite the paper. Volume, article number and DOI will
 [`CITATION.cff`](CITATION.cff) on publication.
 
 ```bibtex
-@article{yang2026dso,
+@article{yang2027dso,
   author  = {Yang, Donguk and Park, Woan-Ho},
   title   = {Distribution System Operator Dispatch of Competing Virtual Power Plants for Green Hydrogen
              from Surplus Wind Power},
   journal = {Applied Energy},
-  year    = {2026},
-  note    = {in press}
+  volume  = {431},
+  pages   = {129597},
+  year    = {2027},
+  doi     = {10.1016/j.apenergy.2026.129597}
 }
 ```
 
