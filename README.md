@@ -139,8 +139,8 @@ and the portfolios of Table 4 are the constants of `vppgh/case.py` and `vppgh/pl
 
 ## Citation
 
-If you use this code, please cite the paper. Volume, article number and DOI will be added here and in
-[`CITATION.cff`](CITATION.cff) on publication.
+If you use this code, please cite the paper in
+[`CITATION.cff`](CITATION.cff).
 
 ```bibtex
 @article{yang2027dso,
