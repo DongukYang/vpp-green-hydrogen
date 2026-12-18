@@ -49,7 +49,6 @@ vppgh/                          shared code: case data (Tables 3-4), IEEE 30-bus
 verify/verify_paper_numbers.py  compares the outputs with the numbers printed in the paper
 data/README.md                  sources of the inputs and where to put them
 config/sites.example.toml       site settings of the open-data files (template)
-tests/                          checks that run without any data
 ```
 
 The two-digit numbers give the order in which the scripts run; `s1` to `s6` are the sensitivity analyses of
@@ -62,7 +61,6 @@ paper it belongs to, its inputs and outputs, and its run time. `python run_all.p
 ```bash
 pip install -r requirements.txt          # Python 3.11 or newer
 python run_all.py --quick                # the three layers on synthetic inputs, a few minutes
-pytest -q                                # solver and model checks, a few seconds
 ```
 
 The quick run needs no data. It generates random wind and weather series (`vppgh/synthetic.py`), takes the IEEE
