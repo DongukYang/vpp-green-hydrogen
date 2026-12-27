@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the article given under preferred-citation."
-title: "vpp-green-hydrogen: code for 'Distribution System Operator Dispatch of Competing Virtual Power Plants for Green Hydrogen from Surplus Wind Power'"
+title: "vpp-green-hydrogen: code for 'Distribution system operator dispatch of competing virtual power plants for green hydrogen from surplus wind power'"
 type: software
 authors:
   - family-names: Yang
@@ -11,7 +11,7 @@ license: MIT
 repository-code: "https://github.com/DongukYang/vpp-green-hydrogen"
 preferred-citation:
   type: article
-  title: "Distribution System Operator Dispatch of Competing Virtual Power Plants for Green Hydrogen from Surplus Wind Power"
+  title: "Distribution system operator dispatch of competing virtual power plants for green hydrogen from surplus wind power"
   authors:
     - family-names: Yang
       given-names: Donguk
@@ -21,4 +21,5 @@ preferred-citation:
   volume: 431
   start: 129597
   year: 2027
+  publisher: "Elsevier"
   doi: "10.1016/j.apenergy.2026.129597"
