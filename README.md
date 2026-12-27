@@ -2,8 +2,8 @@
 
 Code for the paper
 
-> D. Yang, W.-H. Park, "Distribution System Operator Dispatch of Competing Virtual Power Plants for Green Hydrogen
-> from Surplus Wind Power", *Applied Energy* (Dec. 2026).
+> D. Yang, W.-H. Park, "Distribution system operator dispatch of competing virtual power plants for green hydrogen
+> from surplus wind power", *Applied Energy* 431 (2027) 129597. https://doi.org/10.1016/j.apenergy.2026.129597
 
 The paper studies how a distribution system operator can turn wind surplus above firm export limits into hydrogen.
 Its framework has three coupled layers. In the market layer, three virtual power plants compete for the surplus in
@@ -139,19 +139,18 @@ and the portfolios of Table 4 are the constants of `vppgh/case.py` and `vppgh/pl
 
 ## Citation
 
-If you use this code, please cite the paper in
-[`CITATION.cff`](CITATION.cff).
+If you use this code, please cite the paper (also given in [`CITATION.cff`](CITATION.cff)).
 
 ```bibtex
-@article{yang2027dso,
-  author  = {Yang, Donguk and Park, Woan-Ho},
-  title   = {Distribution System Operator Dispatch of Competing Virtual Power Plants for Green Hydrogen
-             from Surplus Wind Power},
-  journal = {Applied Energy},
-  volume  = {431},
-  pages   = {129597},
-  year    = {2027},
-  doi     = {10.1016/j.apenergy.2026.129597}
+@article{yang2027distribution,
+  title={Distribution system operator dispatch of competing virtual power plants for green hydrogen from surplus wind power},
+  author={Yang, Donguk and Park, Woan-Ho},
+  journal={Applied Energy},
+  volume={431},
+  pages={129597},
+  year={2027},
+  publisher={Elsevier},
+  doi={10.1016/j.apenergy.2026.129597}
 }
 ```
 
